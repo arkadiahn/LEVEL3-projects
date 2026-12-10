@@ -31,3 +31,10 @@ This project mirrors how retail organizations operationalize data science to sup
 - [Week 4: Local Multivariate Forecasting](Tasks%20Week%204.ipynb) · [Acceptance criteria](week-4-acceptance-criteria.md)
 
 - [Week 5: Deployment & Model Monitoring](Tasks%20Week%205.ipynb) · [Acceptance criteria](week-5-acceptance-criteria.md)
+
+## Projects
+
+| Project | Repository |
+|---------|------------|
+| level3-data-science | [erraii/level3-data-science](https://github.com/erraii/level3-data-science) |
+| DS-kaufland | [achafai/DS-kaufland](https://github.com/achafai/DS-kaufland) |
