@@ -36,5 +36,5 @@ This project mirrors how retail organizations operationalize data science to sup
 
 | Project | Repository |
 |---------|------------|
-| level3-data-science | [erraii/level3-data-science](https://github.com/erraii/level3-data-science) |
+| level3-data-science | [erraii/level3-retail-forecasting](https://github.com/erraii/level3-retail-forecasting) |
 | DS-kaufland | [achafai/DS-kaufland](https://github.com/achafai/DS-kaufland) |
