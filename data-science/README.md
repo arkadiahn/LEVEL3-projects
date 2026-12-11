@@ -38,3 +38,4 @@ This project mirrors how retail organizations operationalize data science to sup
 |---------|------------|
 | level3-data-science | [erraii/level3-retail-forecasting](https://github.com/erraii/level3-retail-forecasting) |
 | DS-kaufland | [achafai/DS-kaufland](https://github.com/achafai/DS-kaufland) |
+| Kaufland Czech Republic Demand Forecasting | [linh-nguyentm/Kaufland-CzechRepublic-Demand-Forecasting](https://github.com/linh-nguyentm/Kaufland-CzechRepublic-Demand-Forecasting) |
